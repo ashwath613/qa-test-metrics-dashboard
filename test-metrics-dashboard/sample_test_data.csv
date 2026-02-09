@@ -1,0 +1,6 @@
+TestCase_ID,Module,Status,Execution_Time,Defect_Count
+TC01,Login,Pass,5,0
+TC02,Login,Fail,7,1
+TC03,Payment,Pass,4,0
+TC04,Payment,Fail,10,1
+TC05,Dashboard,Pass,3,0

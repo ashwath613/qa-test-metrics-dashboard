@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QA Test Metrics Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h2>QA Test Metrics Dashboard</h2>
+
+    <div class="top-bar">
+        <input type="file" id="fileInput">
+        <button onclick="upload()">Upload CSV</button>
+        <button onclick="downloadCSV()">Download CSV</button>
+        <button onclick="downloadPDF()">Download PDF</button>
+    </div>
+
+    <!-- KPI CARDS -->
+    <div class="cards">
+        <div class="card">Total Tests <span id="total"></span></div>
+        <div class="card">Pass Rate <span id="passRate"></span></div>
+        <div class="card">Fail Rate <span id="failRate"></span></div>
+        <div class="card">Defect Density <span id="defectDensity"></span></div>
+        <div class="card">Efficiency <span id="efficiency"></span></div>
+    </div>
+
+    <!-- DASHBOARD GRID -->
+    <div class="dashboard-grid">
+
+        <div class="left-panel">
+            <div class="chart-box">
+                <h4>Pass vs Fail</h4>
+                <canvas id="pieChart"></canvas>
+            </div>
+
+            <div class="insight-box">
+                <h4>Insights</h4>
+                <ul id="insights"></ul>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <div class="chart-box">
+                <h4>Module Pass Rate</h4>
+                <canvas id="modulePassChart"></canvas>
+            </div>
+
+            <div class="chart-box">
+                <h4>Module Defects</h4>
+                <canvas id="moduleDefectChart"></canvas>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
